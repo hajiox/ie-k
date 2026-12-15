@@ -441,6 +441,20 @@ export default function IekeiRamenLP() {
         <section className="py-16 bg-gray-900">
           <div className="container mx-auto px-4">
             <h2 className="text-3xl font-bold text-center mb-12 text-white font-sans">ご購入はこちらから</h2>
+            <a
+              href="https://www.aizubrandhall.com/view/page/ie-k"
+              target="_blank"
+              rel="noopener"
+              data-shop-position="purchase"
+              style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 16, maxWidth: 850, margin: "16px auto 24px", padding: "15px 20px", borderRadius: 12, background: "#00634c", color: "#fff", lineHeight: 1.55, textAlign: "left", textDecoration: "none" }}
+            >
+              <span>
+                <strong style={{ display: "block", color: "#fff", fontSize: 17 }}>公式オンラインショップで見る</strong>
+                <span style={{ display: "block", color: "#effff9", fontSize: 14 }}>パーフェクトラーメン IE-K　2食・6食・スープのみを選ぶ</span>
+                <small style={{ color: "#effff9", fontSize: 12 }}>公式店の価格・送料はリンク先でご確認ください。</small>
+              </span>
+              <span aria-hidden="true" style={{ fontSize: 23 }}>→</span>
+            </a>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-6xl mx-auto">
               {/* Yahoo!ショッピング */}
               <div className="bg-red-50 border-2 border-red-200 p-6 rounded-lg">
